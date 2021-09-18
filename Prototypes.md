@@ -36,4 +36,4 @@ Site Layout
   * Generate and save new prediction plots (generated saved by station ID and identifying if interval or requested)
   * Display requested plots only while user on page, navigation away from page will reset plots to interval predictions
 * If time interval has not expired and no user requests for new prediction, display current interval predictions
-* Display error dialog in the even no prediction is available
+* Display error dialog in the event no prediction is available
