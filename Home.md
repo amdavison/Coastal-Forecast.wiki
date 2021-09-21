@@ -1,4 +1,4 @@
-Welcome to the Coastal-Forecast wiki!
+# Welcome to the Coastal-Forecast wiki!
 
 Please select from the list of pages in the sidebar or from below.
 * [Prototype](https://github.com/amdavison/Coastal-Forecast/wiki/Prototypes)
