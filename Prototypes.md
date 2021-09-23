@@ -3,7 +3,7 @@ Created by Andrew Davison
 Site Layout
 
 # Sketch
-![CoastalForecastingPrototype](https://user-images.githubusercontent.com/89266929/134590034-3c919fea-efd7-4126-a301-62fc1a2f40e4.png)
+![CoastalForecastingPrototype](https://user-images.githubusercontent.com/89266929/134593577-6c8bd46e-654f-4ce3-a043-084c1783d752.png)
 
 # Scenarios
 * Time interval has expired and new data needs to be retrieved
