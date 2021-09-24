@@ -2,8 +2,8 @@ Created by Andrew Davison
 
 Site Layout
 
-# Sketch
-![CoastalForecastingPrototype](https://user-images.githubusercontent.com/89266929/134593577-6c8bd46e-654f-4ce3-a043-084c1783d752.png)
+# Prototype Sketch
+![Prototype](https://github.com/amdavison/Coastal-Forecast/blob/main/docs/CoastalForecastingPrototype.png)
 
 # Scenarios
 * Time interval has expired and new data needs to be retrieved
